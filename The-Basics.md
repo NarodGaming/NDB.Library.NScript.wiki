@@ -32,6 +32,10 @@ var array
 
 You don't need to give them a data type (like string, integer, list) as NScript will determine this automatically.
 
+Useful notes on creating variables:
+* You cannot put spaces in variable names.
+* You must initialise them before using them, after that, do not initialise them again.
+
 ## Setting variables statically
 
 Setting variables is easy in NScript. You can use any variable which has already been initialised. If it hasn't been initialised, you will be warned in the output.
@@ -43,6 +47,11 @@ array = ["First item", "Second item"]
 ```
 
 Make sure that for variables where you want to set text, like the `text` variable above, you need to put quotes around your text.
+
+
+Useful notes on static variables:
+* You can change a static variable dynamically later on in the script.
+* These will be set as your script says on every script run.
 
 ## Setting variables from arguments (dynamically)
 
@@ -56,6 +65,10 @@ text = array(number)
 ```
 
 In the example above, we have set up a new variable called `length`, and on the following line, set it to the number of items in the `array` variable array, which will return 2. We then set `number` to a randomly generated number between 0 and the length of the `array` variable stored in `length`, which is 2. Finally, we set the `text` variable to the item at the position of the randomly generated number. This could be either 1 or 2.
+
+Useful notes on dynamic variables:
+* You can use the same variable multiple times without re-creating it. This includes switching data types.
+* Dynamic variables are forgotten between command runs, so you cannot reference something from a previous script run, even if it is the same script.
 
 ## Outputting text & variables
 
@@ -73,7 +86,19 @@ The `embedsay` command outputs the contents of the variable, `text`, in to a nea
 
 The `say` command simply outputs the contents of the variable, `text`.
 
-You can output both statically & dynamically (aka you can just put `say "Hello World!"` to output `Hello World!` every time it is ran). If outputting dynamically, please note you cannot output an array.
+You can output both statically & dynamically (aka you can just put `say "Hello World!"` to output `Hello World!` every time it is ran).
+
+Want to output many things in a single line? Use an array. For example
+
+```
+embedsay ["I have a funny joke: ",myjokevar," I hope it made you laugh!"]
+```
+
+If `myjokevar` above was `What do you call a fish wearing a bowtie? Sofishticated.`, it would output `I have a funny joke: What do you call a fish wearing a bowtie? Sofishticated. I hope it made you laugh!` all on a single line.
+
+Useful notes on outputting:
+* Do not use multiple `say`, `embedsay` or `dm` in your script if possible. If you try to use these too rapidly, you will run in to Discord rate limiting. Instead, use an array to output things on to the same line.
+* Using these can be a good way to debug issues in your script.
 
 ## Conditional checking
 
