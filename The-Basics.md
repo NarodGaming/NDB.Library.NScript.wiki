@@ -88,3 +88,8 @@ endif
 ```
 
 This conditional `if` statement would check the contents of the `text` variable. If it equals `Hello World`, it would run the `say` command. Otherwise, it will go to the `endif` and continue running from there.
+
+Useful notes on conditionals:
+* The tab / spacing before the `say` command in the example given, or any of your other commands, does not matter.
+* Make sure your check is completely wrapped in the curly brackets `{}`
+* Make sure you specify an `endif` point, otherwise NScript will consider the entirety of your script to be within the `if` statement.
