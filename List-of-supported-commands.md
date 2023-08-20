@@ -1,7 +1,8 @@
-This is broken down in to 2 categories:
+This is broken down in to 3 categories:
 
 * Commands which can be run by themselves, for example `say`.
 * Commands which are used to set a variable, for example `.length()`.
+* Everything else (e.g. conditionals, setting variables).
 
 # Command which can be run by themselves
 
@@ -76,3 +77,26 @@ Gets the length of a given array.
 * Usage: `arrayLength = arrayVarName.length()`
 
 If `arrayVarName` above had 10 items, this would store `10` in `arrayLength`.
+
+# Everything else
+
+## Setting a variable
+
+Sets a variable to a given static or dynamic piece of data.
+
+* Usage (static): `testVar = "Hello World!"`
+* Usage (dynamic): `testText = testVar`
+* Usage (command-based): `arrayLength = arrayVarName.length()`
+
+## Conditional / if statements.
+
+Checks for a specific condition, and then runs the code block if returns true.
+
+Usage:
+```
+if {myVar = "Hello World!"}
+    say "Hi my condition passed!"
+endif
+```
+
+In the above example, if `myVar` is equal exactly to `Hello World!`, then it will say `Hi my condition passed!` in the server channel.
