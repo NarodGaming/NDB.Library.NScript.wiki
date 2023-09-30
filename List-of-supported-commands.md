@@ -26,15 +26,15 @@ Says the variable or given text out in the message channel the user sent the com
 
 * Usage (static): `embedsay "Hello World!"`
 * Usage (dynamic): `embedsay myVariableHere`
-* Usage (array): `embedsay ["My static text here: ",myDynamicVarHere"]`
+* Usage (array): `embedsay ["My static text here: ",myDynamicVarHere]`
 
 ## dm
 
-DMs the user mentioned by the user in their command message, or if there isn't one, the user who ran the command.
+Sends a direct message to the user mentioned in the input message, or if there isn't one, the user who ran the command.
 
 * Usage (static): `dm "Hello World!"`
 * Usage (dynamic): `dm myVariableHere`
-* Usage (array): `dm["My static text here: ",myDynamicVarHere"]`
+* Usage (array): `dm ["My static text here: ",myDynamicVarHere]`
 
 # Commands which are used to set a variable
 
