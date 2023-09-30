@@ -18,7 +18,7 @@ Says the variable or given text out in the message channel the user sent the com
 
 * Usage (static): `say "Hello World!"`
 * Usage (dynamic): `say myVariableHere`
-* Usage (array): `say ["My static text here: ",myDynamicVarHere"]`
+* Usage (array): `say ["My static text here: ",myDynamicVarHere]`
 
 ## embedsay
 
